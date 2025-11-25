@@ -18,7 +18,7 @@
 │   ├── tooling/                # Development tools
 │   ├── standards/              # Technical standards
 │   ├── deployment/             # Deployment processes
-│   └── index.md                # Deployment index
+│   └── index.md                # Tech index
 ├── testing/                    # Test Documentation
 │   ├── strategy/               # Testing strategies
 │   ├── unit/                   # Unit test documentation
